@@ -120,4 +120,3 @@ scatter3D(NMDSplot$MDS1, NMDSplot$MDS2,NMDSplot$MDS3, theta = 130, bty = "g",
 dev.off()
 ```
 
-![Clatskanie 2012 NMDS Plot](https://github.com/ssimon4/p-tricho-arthropod-community/blob/main/figures/Clats12-3dPlotFinal.pdf)
