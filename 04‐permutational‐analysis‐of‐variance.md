@@ -1,6 +1,6 @@
 ## Introduction
 
-This page contains the scripts and instructions for permutational analysis pf variance (PERMANOVA) for an individual garden and all 2012 survey gardens.
+This page contains the scripts and instructions for permutational analysis of variance (PERMANOVA) for an individual garden and all 2012 survey gardens.
 
 ### Activate R packages for analysis
 ```r
@@ -48,3 +48,23 @@ colnames(clatskanie_2012_community)
 ### PERMANOVA (Clatskanie 2012)
 Columns containing arthropod counts in Clatskanie dataset include 11-27.
 ```r
+Clatskanie2012adonis<-adonis(clatskanie_2012_community[,11:27] ~ Latitude + Geno + as.factor(Block), data=clatskanie_2012_community)
+```
+```r
+Clatskanie2012adonis$aov.tab
+```
+```r
+Permutation: free
+Number of permutations: 999
+
+Terms added sequentially (first to last)
+
+                 Df SumsOfSqs MeanSqs F.Model      R2 Pr(>F)   
+Latitude          1    0.6736 0.67364  3.0718 0.03237  0.002 **
+Geno             29    8.6435 0.29805  1.3591 0.41533  0.005 **
+as.factor(Block)  2    0.7484 0.37418  1.7063 0.03596  0.052 . 
+Residuals        49   10.7455 0.21930         0.51634          
+Total            81   20.8110                 1.00000          
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+```
