@@ -34,7 +34,9 @@ colnames(geno_trait)[6:7]<-c(paste('ResidTps_',colnames(geno_trait[5]),sep=""),p
 ### View corrected value output
 ```r
 head(geno_trait)
+```
 
+```r
        Geno Block Row Column Harmandia.Cecidomyid ResidTps_Harmandia.Cecidomyid Tps_adjusted_Harmandia.Cecidomyid
 1   GW-9804     1  26     35                   72                      45.26271                          52.66720
 2  BESC-206     1  29     34                   57                      32.16395                          39.56845
@@ -50,4 +52,19 @@ jpeg(paste("TPS",colnames(geno_trait[5]),".jpg",sep=""), width=7.5, height=7.5, 
 par(mfrow=c(2,2))
 plot(fitTps)
 dev.off()
+```
+![TPS surface plot](https://github.com/ssimon4/p-tricho-arthropod-community/blob/main/figures/TPS_surfaceHarmandia.Cecidomyid.jpg?raw=true)
+
+### Plot fit of TPS analysis
+```r
+jpeg(paste("TPS_surface",colnames(geno_trait[5]),".jpg",sep=""), width=7.5, height=7.5, units="in", res=800)
+out.p<-predictSurface(fitTps)
+surface(out.p,type="C",xlab="Row",ylab="Col")
+dev.off()
+```
+![TPS fit plot](https://github.com/ssimon4/p-tricho-arthropod-community/blob/main/figures/TPSHarmandia.Cecidomyid.jpg?raw=true)
+
+### Save corrected phenotype values
+```r
+write.csv(geno_trait,'CorrectedValues.csv',row.names=FALSE)
 ```
