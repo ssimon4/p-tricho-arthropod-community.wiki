@@ -2,21 +2,22 @@
 
 This page contains the scripts and instructions for phenotype spatial data correction using R.
 
-## Activate R packages for analysis
+### Activate R packages for analysis
 Package for phenotype spatial correction via fitting a thin plate spline (TPS) surface. 
 ```r
-
 library(fields)
 ```
 
-### Import and subset data to specific survey garden and year for spatial corrections.
+### Import data
+Data subsetted to specific survey garden and year for spatial corrections.
 ```r
 raw_data <- read.csv('ArthropodSurveyData.csv', header = T)
 july_2012<-subset(raw_data, Year=='Jul-12')
 clatskanie_2012<-subset(july_2012, Garden=='Clatskanie')
 ```
 
-### Create new data object to save TPS corrected phenotype values to.
+### Create new data object 
+Object will be used to save TPS corrected phenotype values to.
 ```r
 geno_trait<- subset(Clatskanie, select=c("Geno","Block", "Row", "Column", "Harmandia.Cecidomyid")) #Subsetting the required columns
 attach(geno_trait)
@@ -24,7 +25,8 @@ Row<-as.numeric(geno_trait$Row)
 Col<-as.numeric(geno_trait$Col)
 ```
 
-### Fit thin-plate spline (TPS) and save corrected values to geno_trait data object
+### Fit thin-plate spline (TPS)
+Save corrected values to geno_trait data object
 ```r
 fitTps<-Tps(cbind(Row,Col),geno_trait[,5])
 geno_trait<-cbind(geno_trait,resid(fitTps),resid(fitTps)+mean(geno_trait[,5]))
@@ -46,7 +48,7 @@ head(geno_trait)
 6 HOPF-27-5     1  26      5                   54                      44.88971                          52.29420
 ```
 
-### Plot phenotype distribution in the field
+### Plot phenotype distribution
 ```r
 jpeg(paste("TPS",colnames(geno_trait[5]),".jpg",sep=""), width=7.5, height=7.5, units="in", res=800)
 par(mfrow=c(2,2))
