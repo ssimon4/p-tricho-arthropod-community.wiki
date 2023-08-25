@@ -2,7 +2,7 @@
 
 This page contains the scripts and instructions for phenotype spatial data correction using R.
 
-## Package install
+## Activate R packages for analysis
 Package for phenotype spatial correction via fitting a thin plate spline (TPS) surface. 
 ```r
 
