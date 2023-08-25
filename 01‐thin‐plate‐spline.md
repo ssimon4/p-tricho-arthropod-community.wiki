@@ -9,7 +9,7 @@ Package for phenotype spatial correction via fitting a thin plate spline (TPS) s
 library(fields)
 ```
 
-### Import an subset data to specific survey garden and year for spatial corrections.
+### Import and subset data to specific survey garden and year for spatial corrections.
 ```r
 raw_data <- read.csv('ArthropodSurveyData.csv', header = T)
 july_2012<-subset(raw_data, Year=='Jul-12')
