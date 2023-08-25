@@ -45,7 +45,7 @@ colnames(clatskanie_2012_community)
 [27] "Harmandia.Cecidomyid" 
 ```
 
-###Shannon-Weaver Diversity calculation (Clatskanie 2012)
+### Shannon-Weaver Diversity calculation (Clatskanie 2012)
 Columns containing arthropod counts in Clatskanie dataset include 11-27. Diversity values will be in same order as genotypes in input file.
 ```r
 shannon<-diversity(clatskanie_2012_community[,11:27],index="shannon")
