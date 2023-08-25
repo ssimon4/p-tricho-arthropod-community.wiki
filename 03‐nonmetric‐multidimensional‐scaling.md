@@ -218,7 +218,7 @@ Run 20 stress 0.1024467
      1: scale factor of the gradient < sfgrmin
 ```
 
-###NMDS plot (all gardens 2012)
+### NMDS plot (all gardens 2012)
 Create visualization of NMDS analysis and save as pdf in working directory.
 ```r
 NMDS4All2012<-metaMDS(all_gardens_2012[,11:33],k=4,distance="bray") # Dimensions = 3, Stress = 0.10
@@ -229,4 +229,13 @@ scatter3D(NMDSAllPlot$MDS1, NMDSAllPlot$MDS2,NMDSAllPlot$MDS3, theta = 130, bty 
           pch = 20, cex = 2, ticktype = "detailed", colvar = NULL, col= all_gardens_2012$Color)
 dev.off()
 ```
+![All Gardens NMDS Plot](https://github.com/ssimon4/p-tricho-arthropod-community/blob/main/figures/AllGardens12-3dPlotFinal.jpeg?raw=true)
 
+### Create interactive 3D plot
+```r
+fig <- plot_ly(NMDSAllPlot, x = NMDSAllPlot$MDS1, y = NMDSAllPlot$MDS2, z = NMDSAllPlot$MDS3, color = all_gardens_2012$Garden, colors = c('#2345d8', '#990d0d', '#ceae25'))
+fig <- fig %>% add_markers()
+fig <- fig %>% layout(scene = list(xaxis = list(title = 'NMDS Axis 1'),
+                                   yaxis = list(title = 'NMDS Axis 2'),
+                                   zaxis = list(title = 'NMDS Axis 3')))
+```
