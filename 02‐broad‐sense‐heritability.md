@@ -2,6 +2,8 @@
 
 This page contains the scripts and instructions for running a linear mixed model and calculating broad-sense heritability of the normally distributed phenotypes in garden surveys.
 
+Authors of this analysis: Luke M. Evans (LME), Sandra J. Simon (SJS), and Stephen P. DiFazio (SPD)
+
 ### Activate R packages
 Analysis packages for linear mixed models, heritability calculation, and significance test. 
 ```r
