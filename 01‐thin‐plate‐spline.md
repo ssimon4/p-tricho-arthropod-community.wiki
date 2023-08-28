@@ -2,6 +2,11 @@
 
 This page contains the scripts and instructions for phenotype spatial data correction using R.
 
+Authors of this analysis:
+Luke M. Evans (LME)
+Sandra J. Simon (SJS)
+Stephen P. DiFazio (SPD)
+
 ### Activate R packages for analysis
 Package for phenotype spatial correction via fitting a thin plate spline (TPS) surface. 
 ```r
