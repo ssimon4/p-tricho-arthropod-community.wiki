@@ -2,6 +2,8 @@
 
 This page contains the scripts and instructions for calculating Shannon-Weaver diversity and running a nonmetric-multidimensional scaling (NMDS) analysis for an individual garden and all 2012 survey gardens.
 
+Authors of this analysis: Sandra J. Simon (SJS) and Stephen P. DiFazio (SPD)
+
 ### Activate R packages for analysis
 ```r
 library(vegan)
