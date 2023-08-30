@@ -106,3 +106,13 @@ all_pheno<- all_pheno[order(JGIname),]
 assoc.all_pheno<- all_pheno[2:6]
 write.table(assoc.all_pheno, "corv_MDS_MV_Pheno.txt", row.names=FALSE, quote=FALSE, col.names=FALSE)
 ```
+
+### Multi-trait GWAS
+
+Multi-trait GWAS run using the same command as above with the addition of the ”-n ” option which specifies the number of phenotypes to run in the multivariate analysis from the phenotype file.
+
+Option example:
+```r
+-n [num1] [num2] [num3] [num4] [num5]
+```
+
