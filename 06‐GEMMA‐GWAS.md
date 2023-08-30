@@ -4,6 +4,12 @@ This page contains the link to the repository that contains the code and analysi
 
 Authors of this analysis: Hari B. Chhetri (HBC) and Stephen P. DiFazio (SPD)
 
+### Activate R packages for analysis
+Package for phenotype spatial correction via fitting a thin plate spline (TPS) surface. 
+```r
+library(lme4)
+```
+
 ### Single-trait phenotype file
 Ran GWAS for arthropod traits using ~6.78 million SNPs for 882 trees at MAF cutoff of 0.05 (i.e. SNPs with MAF<0.05 removed from the analyses).
 
@@ -74,3 +80,29 @@ Ran GWAS for arthropod community NMDS positions using ~6.78 million SNPs for 882
 
 California trees/genotypes (CA genotypes) were removed from all analyses to avoid the possible confounding effects of population structure. Creation of the phenotype file for analysis completed in R.
 
+Name files:
+```r
+tfam<-read.table("gatk_882_WG_genotypes_biallelic_snps_VQSR_tranches99_maf005_012.tfam")
+Bnames<-read.table('id_to_name_882.txt');colnames(Bnames)<-c("JG1","Geno","JGIname")
+```
+
+Phenotype files:
+```r
+Pheno<-read.table('corv_MDS_MV_outlier_removed_MADmethod.txt')
+colnames(Pheno)<-c("Geno","MDS1", "MDS2", "MDS3", "MDS4", "MDS5")
+```
+
+Creating merged phenotype and PC matrix:
+```r
+PhPC<-merge(Pheno,Bnames,all.y=T)
+attach(PhPC)
+all_pheno<- PhPC[c(-1, -8)]
+all_pheno<- all_pheno[c(6,1:5)]
+```
+
+Multivariate linear regression for gemma covariates:
+```r
+all_pheno<- all_pheno[order(JGIname),]
+assoc.all_pheno<- all_pheno[2:6]
+write.table(assoc.all_pheno, "corv_MDS_MV_Pheno.txt", row.names=FALSE, quote=FALSE, col.names=FALSE)
+```
