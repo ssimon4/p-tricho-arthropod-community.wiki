@@ -116,3 +116,4 @@ Option example:
 -n [num1] [num2] [num3] [num4] [num5]
 ```
 
+![Corvallis 2015 community MH](https://github.com/ssimon4/p-tricho-arthropod-community/blob/main/figures/corv_MDS_MV_GWAS_plot.jpg?raw=true)
