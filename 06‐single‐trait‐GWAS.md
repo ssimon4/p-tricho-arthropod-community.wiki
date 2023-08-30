@@ -4,3 +4,7 @@ This page contains the link to the repository that contains the code and analysi
 
 Authors of this analysis: Hari B. Chhetri (HBC) and Stephen P. DiFazio (SPD)
 
+### Phenotype file
+
+California trees/genotypes (CA genotypes) were removed from all analyses to avoid the possible confounding effects of population structure.
+
