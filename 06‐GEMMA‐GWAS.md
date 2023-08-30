@@ -117,3 +117,7 @@ Option example:
 ```
 
 ![Corvallis 2015 community MH](https://github.com/ssimon4/p-tricho-arthropod-community/blob/main/figures/corv_MDS_MV_GWAS_plot.jpg?raw=true)
+
+![Corvallis 2015 community qqplot](https://github.com/ssimon4/p-tricho-arthropod-community/blob/main/figures/corv_MDS_MV_step_QQ.jpg?raw=true)
+
+The top 0.1% of SNPs (based on top 0.1% of p-values) were extracted from analysis along with nearest gene model for final gene association list.
