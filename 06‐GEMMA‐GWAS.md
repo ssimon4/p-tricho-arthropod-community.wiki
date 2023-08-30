@@ -65,5 +65,5 @@ Keep output with SNP MAF<0.05 and columns 1 (SNP name), 8 (effect size) and 11 (
 ls -1 *_allsubsets.assoc.txt | while read line ; do awk '{if (NR==1 || $7 >= 0.05 && $7 <= 0.95) print $2"\t"$8"\t"$11}' ${line} > ${line%*_allsubsets.assoc.txt}.ps ; done
 ```
 
-
+![Clatskanie richness MH plot](https://github.com/ssimon4/p-tricho-arthropod-community/blob/main/figures/clats_richness_GWAS_plot.jpg?raw=true)
 
