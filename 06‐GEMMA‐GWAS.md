@@ -4,7 +4,7 @@ This page contains the link to the repository that contains the code and analysi
 
 Authors of this analysis: Hari B. Chhetri (HBC) and Stephen P. DiFazio (SPD)
 
-### Phenotype file
+### Single-trait phenotype file
 Ran GWAS for arthropod traits using ~6.78 million SNPs for 882 trees at MAF cutoff of 0.05 (i.e. SNPs with MAF<0.05 removed from the analyses).
 
 California trees/genotypes (CA genotypes) were removed from all analyses to avoid the possible confounding effects of population structure. Creation of the phenotype file for analysis completed in R.
@@ -68,3 +68,9 @@ ls -1 *_allsubsets.assoc.txt | while read line ; do awk '{if (NR==1 || $7 >= 0.0
 ![Clatskanie richness MH plot](https://github.com/ssimon4/p-tricho-arthropod-community/blob/main/figures/clats_richness_GWAS_plot.jpg?raw=true)
 
 ![Clatskanie richness qqplot](https://github.com/ssimon4/p-tricho-arthropod-community/blob/main/figures/clats_richness_step_QQ.jpg?raw=true)
+
+### Multi-trait phenotype file
+Ran GWAS for arthropod community NMDS positions using ~6.78 million SNPs for 882 trees at MAF cutoff of 0.05 (i.e. SNPs with MAF<0.05 removed from the analyses).
+
+California trees/genotypes (CA genotypes) were removed from all analyses to avoid the possible confounding effects of population structure. Creation of the phenotype file for analysis completed in R.
+
