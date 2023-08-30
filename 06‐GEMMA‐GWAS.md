@@ -67,3 +67,4 @@ ls -1 *_allsubsets.assoc.txt | while read line ; do awk '{if (NR==1 || $7 >= 0.0
 
 ![Clatskanie richness MH plot](https://github.com/ssimon4/p-tricho-arthropod-community/blob/main/figures/clats_richness_GWAS_plot.jpg?raw=true)
 
+![Clatskanie richness qqplot](https://github.com/ssimon4/p-tricho-arthropod-community/blob/main/figures/clats_richness_step_QQ.jpg?raw=true)
