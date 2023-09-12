@@ -4,6 +4,12 @@ This page contains the link to the repository that contains the code and analysi
 
 Authors of this analysis: Hari B. Chhetri (HBC) and Stephen P. DiFazio (SPD)
 
+### Populus trichocarpa genome
+
+P. trichocarpa reference genome version 3.0: https://phytozome-next.jgi.doe.gov/info/Ptrichocarpa_v3_0
+
+Reference publication: Tuskan, G. A., DiFazio, S., Jansson, S., Bohlmann, J., Grigoriev, I., Hellsten, U., … Rokhsar, D. (2006). The Genome of Black Cottonwood, Populus trichocarpa (Torr. &amp; Gray). Science, 313(5793), 1596–1604. https://doi.org/10.1126/science.1128691
+
 ### Activate R packages for analysis
 Package for phenotype spatial correction via fitting a thin plate spline (TPS) surface. 
 ```r
