@@ -24,6 +24,14 @@ Vining, K.J., Pomraning, K.R., Wilhelm, L.J., Priest, H.D., Pellegrini, M., Mock
 
 ### SNP correlation
 
+Populus trichocarpa v3.0:
+https://phytozome-next.jgi.doe.gov/info/Ptrichocarpa_v3_0
+
+Reference publications:
+Weighill, D., Jones, P., Shah, M., Ranjan, P., Muchero, W., Schmutz, J., Sreedasyam, A., Macaya-Sanz, D., Sykes, R., Zhao, N. and Martin, M.Z., 2018. Pleiotropic and epistatic network-based discovery: integrated networks for target gene discovery. Frontiers in Energy Research, 6, p.30. https://doi.org/10.3389/fenrg.2018.00030
+
+Climer, S., Yang, W., de las Fuentes, L., Dávila‐Román, V.G. and Gu, C.C., 2014. A custom correlation coefficient (CCC) approach for fast identification of multi‐snp association patterns in genome‐wide SNPs data. Genetic epidemiology, 38(7), pp.610-621. https://doi.org/10.1002/gepi.21833
+
 ### Metabolite GWAS
 
 ### Rare variant regional metabolite GWAS
