@@ -14,8 +14,13 @@ Weighill, D., Jones, P., Shah, M., Ranjan, P., Muchero, W., Schmutz, J., Sreedas
 
 ### Gene comethylation
 
+Populus trichocarpa v3.0:
+https://phytozome-next.jgi.doe.gov/jbrowse/index.html?data=genomes%2FPtrichocarpa_v3_0&loc=Chr01%3A5055821..45452133&tracks=Transcripts%2CAlt_Transcripts%2CMeDIP_bud_tissue&highlight=
 
+Reference publications:
+Weighill, D., Jones, P., Shah, M., Ranjan, P., Muchero, W., Schmutz, J., Sreedasyam, A., Macaya-Sanz, D., Sykes, R., Zhao, N. and Martin, M.Z., 2018. Pleiotropic and epistatic network-based discovery: integrated networks for target gene discovery. Frontiers in Energy Research, 6, p.30. https://doi.org/10.3389/fenrg.2018.00030
 
+Vining, K.J., Pomraning, K.R., Wilhelm, L.J., Priest, H.D., Pellegrini, M., Mockler, T.C., Freitag, M. and Strauss, S.H., 2012. Dynamic DNA cytosine methylation in the Populus trichocarpa genome: tissue-level variation and relationship to gene expression. BMC genomics, 13, pp.1-19. https://doi.org/10.1186/1471-2164-13-27
 
 ### SNP correlation
 
