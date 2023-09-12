@@ -2,7 +2,7 @@
 
 This page contains the scripts and instructions for permutational analysis of variance (PERMANOVA) for an individual garden and all 2012 survey gardens.
 
-Authors of this analysis: Sandra J. Simon (SJS) and Stephen P. DiFazio (SPD)
+**Authors of this analysis:** Sandra J. Simon (SJS) and Stephen P. DiFazio (SPD)
 
 ### Activate R packages for analysis
 ```r
