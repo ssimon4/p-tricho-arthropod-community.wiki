@@ -6,7 +6,9 @@ Authors of this analysis: Anna Furches (AF), Piet Jones (PJ), and Daniel Jacobso
 
 ### Gene coexpression
 
+JGI Plant Gene Atlas of P. trichocarpa reference Nisqually-1: https://genome.jgi.doe.gov/portal/PoptriAtlaPlate8_FD/PoptriAtlaPlate8_FD.info.html
 
+Reference publication: https://doi.org/10.3389/fenrg.2018.00030
 
 ### Gene comethylation
 
